@@ -8,7 +8,6 @@
   };
 
   const heroGrid = document.getElementById("heroGrid");
-  const searchInput = document.getElementById("searchInput");
   const focusOverlay = document.getElementById("focusOverlay");
   const focusDeck = document.getElementById("focusDeck");
   const toastEl = document.getElementById("toast");
@@ -325,32 +324,10 @@
     if (e.target === focusOverlay) closeFocus();
   });
 
-  // Search
-  searchInput.addEventListener("input", (e) => {
-    state.query = e.target.value;
-    renderHeroGrid();
-    if (state.focusPlatformId) openFocus(state.focusPlatformId);
-  });
-
   // Keyboard shortcuts
   document.addEventListener("keydown", (e) => {
-    const inInput = document.activeElement === searchInput;
-    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-      e.preventDefault();
-      searchInput.focus();
-      searchInput.select();
-    } else if (e.key === "/" && !inInput) {
-      e.preventDefault();
-      searchInput.focus();
-    } else if (e.key === "Escape") {
-      if (state.focusPlatformId) {
-        closeFocus();
-      } else if (state.query) {
-        state.query = "";
-        searchInput.value = "";
-        renderHeroGrid();
-      }
-      searchInput.blur();
+    if (e.key === "Escape" && state.focusPlatformId) {
+      closeFocus();
     }
   });
 
