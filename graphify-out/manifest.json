@@ -448,5 +448,41 @@
     "seen": 1796163594.2140539,
     "ast_hash": "89ffd169d25f1b8f707b476ca1082c9d",
     "semantic_hash": ""
+  },
+  "android/app/build.gradle": {
+    "mtime": 1796168751.2314038,
+    "seen": 1796168874.1251042,
+    "ast_hash": "9977a310a39eac81c694a2e9927231a9",
+    "semantic_hash": ""
+  },
+  "android/app/src/main/java/com/shortcutshub/app/MainActivity.java": {
+    "mtime": 1796168612.0439773,
+    "seen": 1796168874.125107,
+    "ast_hash": "6d1e01ab8583f907e8b1d1e40e8d4b22",
+    "semantic_hash": ""
+  },
+  "android/build.gradle": {
+    "mtime": 1796168553.9960763,
+    "seen": 1796168874.125109,
+    "ast_hash": "1d6b41583bd059f0e6a2bbeb9d641637",
+    "semantic_hash": ""
+  },
+  "android/gradlew": {
+    "mtime": 1796168553.9956915,
+    "seen": 1796168874.12511,
+    "ast_hash": "794669d78aef1dd5c7d889ef618b311a",
+    "semantic_hash": ""
+  },
+  "android/settings.gradle": {
+    "mtime": 1796168690.7191093,
+    "seen": 1796168874.125111,
+    "ast_hash": "4092333470eee8c5489e7b506ff299cb",
+    "semantic_hash": ""
+  },
+  "build_android_apk.sh": {
+    "mtime": 1796168630.2412832,
+    "seen": 1796168874.125118,
+    "ast_hash": "26ac87dbf11037a0a637d1b30b7a567d",
+    "semantic_hash": ""
   }
 }

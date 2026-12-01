@@ -1,8 +1,8 @@
 {
   "app.js": {
-    "mtime": 1796163456.9223194,
-    "seen": 1796163594.213789,
-    "ast_hash": "dd3fa2fbb90eb0adc83b732fe0adf94c",
+    "mtime": 1796164668.4424086,
+    "seen": 1796164697.41727,
+    "ast_hash": "272a89f3829e32697e8927d434cdd6ac",
     "semantic_hash": ""
   },
   "data.js": {
@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796163358.7779152,
-    "seen": 1796163594.213836,
-    "ast_hash": "92069d1e93ea59589a3bf608c350c379",
+    "mtime": 1796164600.0207813,
+    "seen": 1796164697.417282,
+    "ast_hash": "751504de811c8e1ea17d718a3d18253d",
     "semantic_hash": ""
   },
   "js/ogl.js": {

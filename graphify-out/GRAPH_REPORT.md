@@ -1,16 +1,16 @@
 # Graph Report - keyboard-shortcuts  (2026-12-01)
 
 ## Corpus Check
-- 8 files · ~653,905 words
+- 14 files · ~655,582 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2266 nodes · 5244 edges · 106 communities (54 shown, 46 thin omitted)
+- 2292 nodes · 5274 edges · 116 communities (53 shown, 53 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 337 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `740f021c`
+- Built from commit: `05e7f3f5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,17 +25,17 @@
 - K
 - .z
 - sr
-- be
+- .lookAt
 - W
 - V
 - ks
-- ws
+- gt
 - it
 - le
 - .update
 - three.min.js
 - pt
-- .addAttribute
+- ws
 - Lt
 - tn
 - At
@@ -46,34 +46,34 @@
 - sn
 - Lc
 - re
-- ya
+- Xe
 - Ne
-- constructor
-- .setAttribute
+- r
+- en
 - nl
-- er
+- mr
 - xc
 - .multiplyScalar
-- Xe
+- parseObject
 - Wn
 - se
 - yc
-- .constructor
+- constructor
 - yt
 - jc
-- .add
+- n
 - .toJSON
-- en
+- pi
 - ei
 - ml
 - .copy
 - nc
-- .fromJSON
+- el
 - yo
 - .dispatchEvent
 - .dot
 - ls
-- .setFromMatrixPosition
+- .updateWorldMatrix
 - bt
 - .applyMatrix4
 - ec
@@ -82,39 +82,45 @@
 - Ce
 - Kn
 - en
-- mc
+- dc
 - .fromArray
 - us
-- zt
+- ya
 - zl
 - wo
 - bg-engine.js
 - .getRenderList
 - .x
-- .rotateOnAxis
+- .translateOnAxis
 - xs
 - Na
 - bl
 - updateMatrixWorld
 - .updateMatrices
 - es
-- fo
+- s
 - gr
-- bind
-- .updateMatrix
-- parseObject
+- .apply
+- Wl
+- MainActivity
 - fl
 - qc
-- .translateOnAxis
+- .fromJSON
 - q
 - ct
 - ia
 - .parse
 - .updateProjectionMatrix
-- ta
-- Tt
+- ge
+- Ll
+- Rl
 - rc
 - Zc
+- build_android_apk.sh
+- pl
+- gradlew
+- ms
+- qo
 
 ## God Nodes (most connected - your core abstractions)
 1. `_` - 208 edges
@@ -131,19 +137,19 @@
 ## Surprising Connections (you probably didn't know these)
 - `xi()` --indirect_call--> `f()`  [INFERRED]
   js/ogl.js → js/vendor/three.min.js
+- `ws()` --indirect_call--> `R()`  [INFERRED]
+  js/vendor/three.min.js → js/ogl.js
 - `ws()` --indirect_call--> `L()`  [INFERRED]
   js/vendor/three.min.js → js/ogl.js
 - `tt()` --indirect_call--> `Y()`  [INFERRED]
   js/ogl.js → js/vendor/three.min.js
 - `gt()` --indirect_call--> `tt()`  [INFERRED]
   js/vendor/three.min.js → js/ogl.js
-- `et()` --indirect_call--> `S()`  [INFERRED]
-  js/ogl.js → js/vendor/three.min.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (106 total, 46 thin omitted)
+## Communities (116 total, 53 thin omitted)
 
 ### Community 0 - "extract_data.py"
 Cohesion: 0.18
@@ -158,80 +164,80 @@ Cohesion: 0.34
 Nodes (13): cleanShortcutRaw(), closeFocus(), copyText(), escapeHtml(), formatSingleKey(), groupByCategory(), normalizeStr(), openFocus() (+5 more)
 
 ### Community 3 - "_"
-Cohesion: 0.04
-Nodes (47): _, ae(), at, bs(), bt(), ce(), ct(), dt (+39 more)
+Cohesion: 0.03
+Nodes (49): _, ae(), at, bs(), bt(), ct(), dt, Ei (+41 more)
 
 ### Community 4 - "U"
 Cohesion: 0.05
-Nodes (18): ai(), ci(), di(), _e(), fi(), gi(), hi(), ii() (+10 more)
+Nodes (16): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+8 more)
 
 ### Community 5 - "ar"
-Cohesion: 0.08
-Nodes (5): ar, kt(), mr, Ut(), yr
+Cohesion: 0.13
+Nodes (4): ar, dr(), pr(), _r
 
 ### Community 7 - "tn"
-Cohesion: 0.14
-Nodes (7): fr(), A(), E(), m(), p(), ns(), tn
+Cohesion: 0.11
+Nodes (9): fr(), A(), E(), m(), v(), ns(), tn, tr (+1 more)
 
 ### Community 8 - "K"
-Cohesion: 0.21
+Cohesion: 0.22
 Nodes (3): br, K, kr
 
 ### Community 9 - ".z"
-Cohesion: 0.08
-Nodes (5): Gs(), Hs(), Os(), Rt(), Xs()
+Cohesion: 0.09
+Nodes (3): Gs(), Hs(), Xs()
 
 ### Community 10 - "sr"
-Cohesion: 0.08
-Nodes (13): cr, dr(), ke, ki(), pr(), sr(), C(), et() (+5 more)
+Cohesion: 0.07
+Nodes (13): cr, er, ke, ki(), nn(), sr(), C(), et() (+5 more)
 
-### Community 11 - "be"
-Cohesion: 0.27
-Nodes (6): be(), gt, nn(), l(), h(), l()
+### Community 11 - ".lookAt"
+Cohesion: 0.10
+Nodes (12): be(), _e(), gt, Ie(), Ne(), rn, l(), we() (+4 more)
 
 ### Community 12 - "W"
 Cohesion: 0.06
-Nodes (14): bi(), Fs(), _i(), on, pn, pt, rn, Si() (+6 more)
+Nodes (14): bi(), Fs(), _i(), on, pn, pt, Si(), Ti() (+6 more)
 
 ### Community 13 - "V"
 Cohesion: 0.08
 Nodes (4): De(), ji(), qi(), V
 
-### Community 15 - "ws"
-Cohesion: 0.05
-Nodes (52): v(), j(), tr, R(), bi(), bs, dispose(), ds() (+44 more)
+### Community 15 - "gt"
+Cohesion: 0.14
+Nodes (23): j(), ds(), G(), k(), V(), z(), F(), z() (+15 more)
 
 ### Community 16 - "it"
-Cohesion: 0.15
-Nodes (3): Ds(), it, St
+Cohesion: 0.12
+Nodes (4): Ds(), it, or, St
 
 ### Community 18 - ".update"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (4): cs, is, rr, Ys()
 
 ### Community 19 - "three.min.js"
-Cohesion: 0.04
-Nodes (30): Vr(), $c(), Ga, Hi(), hr(), intersectObject(), intersectObjects(), ir() (+22 more)
+Cohesion: 0.03
+Nodes (36): Vr(), bi(), bs, $c(), fi(), Ga, Hi(), hr() (+28 more)
 
-### Community 20 - "pt"
-Cohesion: 0.05
-Nodes (3): eh, pt(), Dt()
+### Community 21 - "ws"
+Cohesion: 0.15
+Nodes (14): C(), f(), m(), mt(), J(), _t, ws(), At() (+6 more)
 
 ### Community 23 - "tn"
 Cohesion: 0.05
-Nodes (8): bo, dt(), $e(), ms(), Qe(), ss(), tn, ut()
+Nodes (11): _a, bo, dt(), $e(), fo(), is(), Qe(), ss() (+3 more)
 
 ### Community 24 - "At"
-Cohesion: 0.07
-Nodes (3): pe, At, fe
+Cohesion: 0.06
+Nodes (4): me(), pe, At, fe
 
 ### Community 25 - "copy"
-Cohesion: 0.06
-Nodes (6): clone(), copy(), A(), sc, ts(), Xn()
+Cohesion: 0.08
+Nodes (5): Aa, ai, clone(), copy(), sc
 
 ### Community 27 - "e"
 Cohesion: 0.10
-Nodes (17): cl, er(), hl, ii, load(), oc, ol, parse() (+9 more)
+Nodes (17): br(), cl, i(), hl, il(), load(), oc, ol (+9 more)
 
 ### Community 29 - "sn"
 Cohesion: 0.05
@@ -241,93 +247,77 @@ Nodes (11): an, cn, dn, fn, hn, ln, on, pn (+3 more)
 Cohesion: 0.08
 Nodes (4): bc, getInput(), getOutput(), Lc
 
-### Community 32 - "ya"
-Cohesion: 0.08
-Nodes (17): Ah, ao(), eo(), fh, hh, ho(), ja(), lo() (+9 more)
-
-### Community 33 - "Ne"
+### Community 32 - "Xe"
 Cohesion: 0.09
-Nodes (3): ri(), ai, Ne
+Nodes (18): ao(), cs, Do, eo(), go, ho(), hs, io() (+10 more)
 
-### Community 34 - "constructor"
-Cohesion: 0.21
-Nodes (20): br(), constructor(), i(), t(), gi(), l(), o(), i() (+12 more)
+### Community 34 - "r"
+Cohesion: 0.22
+Nodes (19): t(), gi(), l(), o(), i(), a(), ka(), c() (+11 more)
 
-### Community 35 - ".setAttribute"
-Cohesion: 0.15
-Nodes (6): ca, Da, v(), mn, i(), yn()
-
-### Community 36 - "nl"
+### Community 35 - "en"
 Cohesion: 0.10
-Nodes (3): il(), Ll, nl
+Nodes (5): ca, co(), en, mn, p()
 
-### Community 39 - ".multiplyScalar"
-Cohesion: 0.12
-Nodes (8): as(), S(), is(), os(), setDirection(), setFromCamera(), M(), b()
+### Community 37 - "mr"
+Cohesion: 0.15
+Nodes (4): kt(), mr, Ut(), yr
 
-### Community 40 - "Xe"
-Cohesion: 0.08
-Nodes (10): _a, cs, Do, go, hs, Rs, w(), Vs (+2 more)
+### Community 40 - "parseObject"
+Cohesion: 0.10
+Nodes (7): fa, $l, parseObject(), Rs, ta, tc, Vs
 
 ### Community 41 - "Wn"
 Cohesion: 0.11
-Nodes (22): _allocateTargets(), _applyPMREM(), _blur(), _cleanup(), compileCubemapShader(), compileEquirectangularShader(), _compileMaterial(), fromCubemap() (+14 more)
+Nodes (23): _allocateTargets(), _applyPMREM(), _blur(), _cleanup(), compileCubemapShader(), compileEquirectangularShader(), _compileMaterial(), fromCubemap() (+15 more)
 
-### Community 44 - ".constructor"
+### Community 44 - "constructor"
 Cohesion: 0.14
-Nodes (13): d(), u(), y(), v(), mi(), g(), y(), oi() (+5 more)
+Nodes (15): constructor(), d(), u(), Da, v(), y(), v(), mi() (+7 more)
 
 ### Community 45 - "yt"
 Cohesion: 0.09
 Nodes (3): vi(), h(), yt
 
-### Community 48 - ".toJSON"
-Cohesion: 0.10
-Nodes (4): ac, Al, r(), tc
+### Community 47 - "n"
+Cohesion: 0.15
+Nodes (7): ze, er(), je, jn(), oi(), r(), n()
 
-### Community 49 - "en"
-Cohesion: 0.12
-Nodes (8): ci, en, pi(), p(), Si(), ti, update(), wh()
+### Community 48 - ".toJSON"
+Cohesion: 0.15
+Nodes (3): ac, r(), ts()
+
+### Community 49 - "pi"
+Cohesion: 0.17
+Nodes (8): ci, i(), pi(), p(), Si(), ti, Xn(), yn()
 
 ### Community 50 - "ei"
-Cohesion: 0.13
-Nodes (9): ei, s(), gn(), a(), o(), ni, rt, yi() (+1 more)
+Cohesion: 0.11
+Nodes (11): dispose(), ei, s(), Et, ni, G(), U(), rt (+3 more)
 
 ### Community 52 - ".copy"
-Cohesion: 0.16
-Nodes (4): he(), Lt, Ot, ur()
+Cohesion: 0.15
+Nodes (5): he(), Lt, Ot, ur(), ye()
 
 ### Community 57 - ".dispatchEvent"
-Cohesion: 0.17
+Cohesion: 0.16
 Nodes (4): Re(), gs, v(), ys
 
 ### Community 58 - ".dot"
-Cohesion: 0.17
-Nodes (4): ht(), setFromCartesianCoords(), setFromVector3(), Rt()
-
-### Community 60 - ".setFromMatrixPosition"
-Cohesion: 0.15
-Nodes (4): Se(), we(), qn, b()
+Cohesion: 0.14
+Nodes (4): S(), ht(), M(), b()
 
 ### Community 61 - "bt"
-Cohesion: 0.13
-Nodes (4): Aa, bt, Ra, Tt
-
-### Community 69 - "mc"
-Cohesion: 0.24
-Nodes (3): dc, mc(), pc
+Cohesion: 0.14
+Nodes (5): bt, ii, parseTextures(), Ra, Tt
 
 ### Community 71 - "us"
 Cohesion: 0.23
 Nodes (3): kl, Ql, us()
 
-### Community 72 - "zt"
-Cohesion: 0.24
-Nodes (4): Ie(), Ne(), or, zt
-
-### Community 73 - "zl"
-Cohesion: 0.22
-Nodes (3): n(), parseShapes(), zl
+### Community 72 - "ya"
+Cohesion: 0.15
+Nodes (7): Ah, fh, hh, lo(), Mh, uo(), ya
 
 ### Community 74 - "wo"
 Cohesion: 0.18
@@ -337,49 +327,61 @@ Nodes (3): jo, wo, xo
 Cohesion: 0.40
 Nodes (8): bootEngine(), changeBackground(), getNextBgUrl(), loadVideoSource(), playNextVideoTrack(), renderWidgetList(), selectBackground(), startBgInterval()
 
+### Community 79 - "xs"
+Cohesion: 0.19
+Nodes (3): qs(), b(), xs
+
 ### Community 80 - "Na"
 Cohesion: 0.20
 Nodes (5): Ba, Ko, Na, _o, to()
 
 ### Community 82 - "updateMatrixWorld"
-Cohesion: 0.24
+Cohesion: 0.22
 Nodes (3): _s(), n(), updateMatrixWorld()
 
-### Community 85 - "fo"
+### Community 85 - "s"
 Cohesion: 0.24
-Nodes (4): fo(), mo(), l(), po
+Nodes (9): s(), A(), G(), H(), O(), U(), mo(), l() (+1 more)
 
-### Community 87 - "bind"
-Cohesion: 0.25
-Nodes (5): bind(), bindSkeletons(), getValue(), parseSkeletons(), setValue()
+### Community 87 - ".apply"
+Cohesion: 0.13
+Nodes (7): bind(), bindSkeletons(), getValue(), parseSkeletons(), pc, setValue(), uh()
 
-### Community 89 - "parseObject"
-Cohesion: 0.25
-Nodes (6): co(), fa, io(), ka(), parseObject(), xa
+### Community 89 - "MainActivity"
+Cohesion: 0.26
+Nodes (8): android.annotation.SuppressLint, MainActivity, android.os.Bundle, android.webkit.WebView, androidx.appcompat.app.AppCompatActivity, androidx.webkit.WebViewAssetLoader, Override, WebView
 
-### Community 100 - "Tt"
-Cohesion: 0.40
-Nodes (3): Et, Tt(), Zh()
+### Community 94 - "q"
+Cohesion: 0.23
+Nodes (3): p(), q, zi()
+
+### Community 106 - "build_android_apk.sh"
+Cohesion: 0.33
+Nodes (5): ANDROID_HOME, BUILD_TOOLS, JAVA_HOME, PATH, build_android_apk.sh script
+
+### Community 109 - "gradlew"
+Cohesion: 0.83
+Nodes (3): gradlew script, die(), warn()
 
 ## Knowledge Gaps
-- **30 isolated node(s):** `fe`, `Ei`, `J`, `H`, `ir` (+25 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 647 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **46 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **35 isolated node(s):** `build_android_apk.sh script`, `BUILD_TOOLS`, `JAVA_HOME`, `ANDROID_HOME`, `PATH` (+30 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 656 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **53 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_` connect `_` to `webgl-backgrounds.js`, `U`, `ar`, `tn`, `K`, `.z`, `sr`, `be`, `W`, `V`, `ks`, `ws`, `it`, `le`, `.update`, `three.min.js`, `.addAttribute`, `At`, `Ne`, `er`, `.add`, `.copy`, `.dispatchEvent`, `.setFromMatrixPosition`, `en`, `zt`, `.getRenderList`, `.x`, `.rotateOnAxis`, `xs`, `gr`, `.translateOnAxis`, `q`?**
-  _High betweenness centrality (0.365) - this node is a cross-community bridge._
-- **Why does `ws()` connect `ws` to `sr`, `three.min.js`, `pt`, `Lt`, `tn`, `copy`, `vt`, `St`, `Ne`, `constructor`, `.setAttribute`, `xc`, `.multiplyScalar`, `Xe`, `se`, `.constructor`, `en`, `ei`, `nc`, `yo`, `.dispatchEvent`, `.dot`, `bt`, `.applyMatrix4`, `Ce`, `xs`, `updateMatrixWorld`, `bind`, `ct`, `ia`, `Tt`, `.decompose`?**
-  _High betweenness centrality (0.150) - this node is a cross-community bridge._
-- **Why does `R()` connect `ws` to `sr`, `_`?**
-  _High betweenness centrality (0.104) - this node is a cross-community bridge._
+- **Why does `_` connect `_` to `webgl-backgrounds.js`, `U`, `ar`, `tn`, `K`, `.z`, `sr`, `.lookAt`, `W`, `V`, `ks`, `it`, `le`, `.update`, `three.min.js`, `At`, `mr`, `se`, `n`, `.copy`, `.dispatchEvent`, `.updateWorldMatrix`, `.applyMatrix4`, `en`, `.getRenderList`, `.x`, `.translateOnAxis`, `xs`, `gr`, `q`?**
+  _High betweenness centrality (0.349) - this node is a cross-community bridge._
+- **Why does `ws()` connect `ws` to `tn`, `sr`, `gt`, `three.min.js`, `Lt`, `tn`, `copy`, `vt`, `St`, `r`, `en`, `.multiplyScalar`, `se`, `constructor`, `n`, `ei`, `yo`, `.dispatchEvent`, `bt`, `.applyMatrix4`, `Ce`, `xs`, `updateMatrixWorld`, `s`, `.apply`, `ct`, `ia`?**
+  _High betweenness centrality (0.152) - this node is a cross-community bridge._
+- **Why does `R()` connect `tn` to `sr`, `_`, `ws`?**
+  _High betweenness centrality (0.106) - this node is a cross-community bridge._
 - **Are the 21 inferred relationships involving `ws()` (e.g. with `L()` and `R()`) actually correct?**
   _`ws()` has 21 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `fe`, `Ei`, `J` to the rest of the system?**
-  _30 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `build_android_apk.sh script`, `BUILD_TOOLS`, `JAVA_HOME` to the rest of the system?**
+  _35 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `webgl-backgrounds.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06464883925947693 - nodes in this community are weakly interconnected._
 - **Should `_` be split into smaller, more focused modules?**
-  _Cohesion score 0.035298035298035296 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.03327596098680436 - nodes in this community are weakly interconnected._

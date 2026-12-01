@@ -1,13 +1,18 @@
 # Graph Report - keyboard-shortcuts  (2026-12-01)
 
 ## Corpus Check
-- 8 files · ~653,993 words
+- 8 files · ~653,905 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
 - 2266 nodes · 5244 edges · 106 communities (54 shown, 46 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 337 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `740f021c`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - extract_data.py
