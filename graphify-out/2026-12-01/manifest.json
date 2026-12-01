@@ -1,0 +1,44 @@
+{
+  "app.js": {
+    "mtime": 1796162842.783139,
+    "seen": 1796162872.252598,
+    "ast_hash": "a70dc07c9b9edbc819d0c27a567c2a21",
+    "semantic_hash": ""
+  },
+  "data.js": {
+    "mtime": 1796152145.5570986,
+    "seen": 1796152321.337889,
+    "ast_hash": "e89ca9c5f9bdca431b76980fa972ecd0",
+    "semantic_hash": ""
+  },
+  "data.json": {
+    "mtime": 1796152145.5498295,
+    "seen": 1796152321.337893,
+    "ast_hash": "62c3d47783132af4587f0cdaae142473",
+    "semantic_hash": ""
+  },
+  "extract_data.py": {
+    "mtime": 1796152118.7970433,
+    "seen": 1796152321.3378959,
+    "ast_hash": "42027b1d0537b97f67890b440024f328",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1796162801.4359977,
+    "seen": 1796162872.252626,
+    "ast_hash": "6ae328df5d9770c100de36ef495d7cb5",
+    "semantic_hash": ""
+  },
+  "js/ogl.js": {
+    "mtime": 1796153054.5988517,
+    "seen": 1796153153.4338791,
+    "ast_hash": "2053a58c70590e81b8c60af3390458db",
+    "semantic_hash": ""
+  },
+  "js/webgl-backgrounds.js": {
+    "mtime": 1796153054.6000326,
+    "seen": 1796153153.433881,
+    "ast_hash": "67b9760dce7edaab07347970961fdfe9",
+    "semantic_hash": ""
+  }
+}
