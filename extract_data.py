@@ -394,6 +394,39 @@ def vscode_shortcuts():
     return items
 
 
+def macos_special_shortcuts():
+    """Thor & custom macOS/peripheral shortcuts from system-improvements."""
+    return [
+        # Thor — Alternador de Aplicativos
+        {"action": "Thor: Replace Monitor (Tela externa principal)", "shortcut": "Option + 1", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Secondary Monitor (MacBook + externo)", "shortcut": "Option + 2", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Clamshell Monitor (Modo tampa fechada)", "shortcut": "Option + 3", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Antigravity", "shortcut": "Option + A", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Discord", "shortcut": "Option + D", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: WhatsApp", "shortcut": "Option + W", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: AyuGram", "shortcut": "Option + T", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Ferdium", "shortcut": "Option + F", "category": "THOR — ALTERNADOR DE APPS"},
+        # Especiais macOS & Periféricos (system-improvements)
+        {"action": "Copyboard (CopyClip Sync — Histórico)", "shortcut": "Option + C", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Central de Notificações / Widgets", "shortcut": "Option + N", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Abrir Launchpad (Zero-TCC)", "shortcut": "Home", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Abrir Launchpad (Toque isolado <400ms)", "shortcut": "Left Command", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Atuar como Right Command (⌘)", "shortcut": "AltGr", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Diminuir Brilho", "shortcut": "F1", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Aumentar Brilho", "shortcut": "F2", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Mission Control", "shortcut": "F3", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Spotlight / Busca", "shortcut": "F4", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Ditado / Microfone", "shortcut": "F5", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Não Perturbe / Foco", "shortcut": "F6", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Faixa Anterior / Rewind", "shortcut": "F7", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Play / Pause", "shortcut": "F8", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Próxima Faixa / Fast Forward", "shortcut": "F9", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Mudo", "shortcut": "F10", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Diminuir Volume", "shortcut": "F11", "category": "ESPECIAIS & PERIFÉRICOS"},
+        {"action": "Aumentar Volume", "shortcut": "F12", "category": "ESPECIAIS & PERIFÉRICOS"},
+    ]
+
+
 def main():
     platforms = [
         {
@@ -402,7 +435,10 @@ def main():
             "group": "Sistema",
             "icon": "laptop",
             "color": "#a855f7",
-            "items": parse_simple_platform("APPLE MAC OS 3548112a63328061a337ed7ed3fc65ba.html", "Geral"),
+            "items": (
+                macos_special_shortcuts()
+                + parse_simple_platform("APPLE MAC OS 3548112a63328061a337ed7ed3fc65ba.html", "Geral")
+            ),
         },
         {
             "id": "finder",
