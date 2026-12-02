@@ -484,5 +484,11 @@
     "seen": 1796168874.125118,
     "ast_hash": "26ac87dbf11037a0a637d1b30b7a567d",
     "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796227292.3019314,
+    "seen": 1796227322.470676,
+    "ast_hash": "78fa913b10ec51665304bd31544ee1b5",
+    "semantic_hash": ""
   }
 }

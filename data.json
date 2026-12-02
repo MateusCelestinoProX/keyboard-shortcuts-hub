@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "totalShortcuts": 738,
+  "totalShortcuts": 744,
   "platforms": [
     {
       "id": "macos",
@@ -47,6 +47,36 @@
         {
           "action": "Thor: Ferdium",
           "shortcut": "Option + F",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: System Settings",
+          "shortcut": "Option + ,",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: Antigravity Tools",
+          "shortcut": "Option + Control + T",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: Bitwarden",
+          "shortcut": "Option + B",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: M.C.P PERSONAL OS",
+          "shortcut": "Option + P",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: Feishin",
+          "shortcut": "Option + Shift + F",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: SimpleLogin",
+          "shortcut": "Option + S",
           "category": "THOR — ALTERNADOR DE APPS"
         },
         {

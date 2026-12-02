@@ -394,10 +394,62 @@ def vscode_shortcuts():
     return items
 
 
-def macos_special_shortcuts():
-    """Thor & custom macOS/peripheral shortcuts from system-improvements."""
+def _format_thor_shortcut(raw_shortcut: str) -> str:
+    """Convert Thor shortcut notation (e.g. 'ctrl+alt+t') to Hub display format."""
+    mod_map = {
+        "alt": "Option",
+        "opt": "Option",
+        "option": "Option",
+        "ctrl": "Control",
+        "control": "Control",
+        "shift": "Shift",
+        "cmd": "Command",
+        "command": "Command",
+    }
+    mod_order = {"Option": 0, "Control": 1, "Shift": 2, "Command": 3}
+    parts = [p.strip() for p in raw_shortcut.split("+") if p.strip()]
+    mods = []
+    keys = []
+    for p in parts:
+        low = p.lower()
+        if low in mod_map:
+            mods.append(mod_map[low])
+        else:
+            keys.append(p.upper() if len(p) == 1 and p.isalpha() else p)
+    mods.sort(key=lambda m: mod_order.get(m, 99))
+    return " + ".join(mods + keys)
+
+
+def _load_thor_shortcuts():
+    """Load live Thor.app shortcuts from apps.json with up-to-date fallback."""
+    thor_descriptions = {
+        "Replace Monitor": "Thor: Replace Monitor (Tela externa principal)",
+        "Secondary Monitor": "Thor: Secondary Monitor (MacBook + externo)",
+        "Clamshell Monitor": "Thor: Clamshell Monitor (Modo tampa fechada)",
+    }
+    apps_json = os.path.expanduser("~/Library/Application Support/Thor/apps.json")
+    if os.path.exists(apps_json):
+        try:
+            with open(apps_json, "r", encoding="utf-8") as f:
+                entries = json.load(f)
+            items = []
+            for entry in entries:
+                name = entry.get("appDisplayName", "").strip()
+                raw_sc = entry.get("shortcut", "").strip()
+                if not name or not raw_sc:
+                    continue
+                action = thor_descriptions.get(name, f"Thor: {name}")
+                items.append({
+                    "action": action,
+                    "shortcut": _format_thor_shortcut(raw_sc),
+                    "category": "THOR — ALTERNADOR DE APPS",
+                })
+            if items:
+                return items
+        except Exception:
+            pass
+
     return [
-        # Thor — Alternador de Aplicativos
         {"action": "Thor: Replace Monitor (Tela externa principal)", "shortcut": "Option + 1", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: Secondary Monitor (MacBook + externo)", "shortcut": "Option + 2", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: Clamshell Monitor (Modo tampa fechada)", "shortcut": "Option + 3", "category": "THOR — ALTERNADOR DE APPS"},
@@ -406,6 +458,18 @@ def macos_special_shortcuts():
         {"action": "Thor: WhatsApp", "shortcut": "Option + W", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: AyuGram", "shortcut": "Option + T", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: Ferdium", "shortcut": "Option + F", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: System Settings", "shortcut": "Option + ,", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Antigravity Tools", "shortcut": "Option + Control + T", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Bitwarden", "shortcut": "Option + B", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: M.C.P PERSONAL OS", "shortcut": "Option + P", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Feishin", "shortcut": "Option + Shift + F", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: SimpleLogin", "shortcut": "Option + S", "category": "THOR — ALTERNADOR DE APPS"},
+    ]
+
+
+def macos_special_shortcuts():
+    """Thor & custom macOS/peripheral shortcuts from system-improvements."""
+    return _load_thor_shortcuts() + [
         # Especiais macOS & Periféricos (system-improvements)
         {"action": "Copyboard (CopyClip Sync — Histórico)", "shortcut": "Option + C", "category": "ESPECIAIS & PERIFÉRICOS"},
         {"action": "Central de Notificações / Widgets", "shortcut": "Option + N", "category": "ESPECIAIS & PERIFÉRICOS"},
