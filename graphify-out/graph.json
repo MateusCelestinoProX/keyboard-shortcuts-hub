@@ -8168,7 +8168,7 @@
       "file_type": "code",
       "norm_label": "closefocus()",
       "source_file": "app.js",
-      "source_location": "L316"
+      "source_location": "L317"
     },
     {
       "id": "app_copytext",
@@ -28074,7 +28074,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L293",
+      "source_location": "L294",
       "weight": 1.0
     },
     {
@@ -28086,7 +28086,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L298",
+      "source_location": "L299",
       "weight": 1.0
     },
     {
@@ -28098,7 +28098,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L305",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
@@ -61062,7 +61062,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.js",
-      "source_location": "L316",
+      "source_location": "L317",
       "weight": 1.0
     },
     {
@@ -85225,7 +85225,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app.js",
-      "source_location": "L309",
+      "source_location": "L310",
       "weight": 1.0
     },
     {
@@ -89190,5 +89190,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "edf1e9d3b8fbecb392324e47c577f8d47c495916"
+  "built_at_commit": "e8496eb88380a5bc96c569725c1459a9c69ccda4"
 }

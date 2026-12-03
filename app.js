@@ -284,6 +284,7 @@
       : plat.items;
 
     const svg = PLATFORM_SVGS[plat.id] || PLATFORM_SVGS.macos;
+    focusDeck.style.setProperty("--deck-accent", plat.color || "#a855f7");
 
     focusDeck.innerHTML = `
       <div class="hero-glow" style="background: ${plat.color}; top: -60px; right: -40px; width: 220px; height: 220px;"></div>
