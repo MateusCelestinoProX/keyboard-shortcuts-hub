@@ -4,7 +4,7 @@ Catálogo visual ultra-minimalista de atalhos de teclado e comandos por platafor
 
 ---
 
-## 📦 Plataformas & Cobertura (`738` itens em `12` plataformas)
+## 📦 Plataformas & Cobertura (`905` itens em `13` plataformas)
 
 | Plataforma | Itens | Categorias |
 | :--- | :---: | :--- |
@@ -20,6 +20,7 @@ Catálogo visual ultra-minimalista de atalhos de teclado e comandos por platafor
 | **Google Photos** | 17 | Geral, Edição de Fotos, Ações |
 | **Notion** | 200 | 11 categorias de atalhos (`117`) + `Fórmulas` (`83`) |
 | **Telegram** | 31 | `CHAT`, `SEARCH`, `MARKDOWN`, `OTHERS`, `MOUSE`, `GESTURES` (Mac & Windows) |
+| **Antigravity 2.0** | 161 | `ANTIGRAVITY APP` (Navegação, Paletas, Side Panel, Split View, Composer, Voz), `IDE & EXTENSÕES`, `CLI (agy)` (Global, Subagents, Swarm, Artifacts, `/diff`, `/codesearch`, `/resume`, Vim Mode), `SLASH COMMANDS` |
 
 ---
 

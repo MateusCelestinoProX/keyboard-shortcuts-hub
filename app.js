@@ -26,6 +26,7 @@
     "google-photos": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c0-3 2.5-5 5-5 1.5 0 2.5 1 2.5 2.5S18 12 15 12h-3Z"/><path d="M12 12c0 3-2.5 5-5 5-1.5 0-2.5-1-2.5-2.5S6 12 9 12h3Z"/><path d="M12 12c-3 0-5-2.5-5-5 0-1.5 1-2.5 2.5-2.5S12 6 12 9v3Z"/><path d="M12 12c3 0 5 2.5 5 5 0 1.5-1 2.5-2.5 2.5S12 18 12 15v-3Z"/></svg>`,
     notion: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11l3 3v13H8l-3-3V4Z"/><path d="M9 16V9l6 7V9"/></svg>`,
     telegram: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 3-9 18-3.5-7L2 10.5 21 3Z"/><path d="M21 3 8.5 14"/></svg>`,
+    antigravity: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 20l4.2-2.4L12 11l3.3 6.6L19.5 20 12 3Z"/><path d="M7.5 14.5c2.8 1.2 6.2 1.2 9 0"/><circle cx="12" cy="7.5" r="0.8" fill="currentColor"/></svg>`,
   };
 
   function normalizeStr(s) {
@@ -98,6 +99,13 @@
   function renderCombo(combo) {
     const trimmed = combo.trim();
     if (!trimmed) return "";
+
+    if (trimmed.includes(", ")) {
+      return trimmed
+        .split(", ")
+        .map((p) => renderCombo(p))
+        .join('<span class="key-sep">·</span>');
+    }
 
     if (trimmed.includes("+")) {
       return trimmed
