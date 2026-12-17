@@ -333,7 +333,7 @@
       bgInterval = null;
     }
     if (webglTypes.includes(wallpaperCategory)) return;
-    bgInterval = setInterval(changeBackground, bgSpeed);
+    bgInterval = setInterval(() => { if (!document.hidden) changeBackground(); }, bgSpeed);
   }
 
   function selectBackground(id) {
