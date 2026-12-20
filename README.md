@@ -4,11 +4,11 @@ Catálogo visual ultra-minimalista de atalhos de teclado e comandos por platafor
 
 ---
 
-## 📦 Plataformas & Cobertura (`905` itens em `13` plataformas)
+## 📦 Plataformas & Cobertura (`906` itens em `13` plataformas)
 
 | Plataforma | Itens | Categorias |
 | :--- | :---: | :--- |
-| **Apple macOS** | 65 | `THOR — ALTERNADOR DE APPS` (8), `ESPECIAIS & PERIFÉRICOS` (17), `APPLE MAC OS`, `SLEEP, OFF, SHOTDOWN` |
+| **Apple macOS** | 72 | `THOR — ALTERNADOR DE APPS` (15), `ESPECIAIS & PERIFÉRICOS` (17), `APPLE MAC OS` (30), `SLEEP, OFF, SHOTDOWN` (10) |
 | **Finder** | 66 | `Finder and System Shortcuts` |
 | **Spotlight** | 11 | `SPOTLIGTH` |
 | **Terminal** | 98 | Janelas e abas, Editar linha de comando, Selecionar e buscar texto, Marcas e favoritos, Outros |

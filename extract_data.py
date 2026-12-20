@@ -464,6 +464,7 @@ def _load_thor_shortcuts():
         {"action": "Thor: M.C.P PERSONAL OS", "shortcut": "Option + P", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: Feishin", "shortcut": "Option + Shift + F", "category": "THOR — ALTERNADOR DE APPS"},
         {"action": "Thor: SimpleLogin", "shortcut": "Option + S", "category": "THOR — ALTERNADOR DE APPS"},
+        {"action": "Thor: Helium", "shortcut": "Option + H", "category": "THOR — ALTERNADOR DE APPS"},
     ]
 
 

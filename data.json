@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04",
-  "totalShortcuts": 905,
+  "generatedAt": "2026-12-20",
+  "totalShortcuts": 906,
   "platforms": [
     {
       "id": "macos",
@@ -77,6 +77,11 @@
         {
           "action": "Thor: SimpleLogin",
           "shortcut": "Option + S",
+          "category": "THOR — ALTERNADOR DE APPS"
+        },
+        {
+          "action": "Thor: Helium",
+          "shortcut": "Option + H",
           "category": "THOR — ALTERNADOR DE APPS"
         },
         {
